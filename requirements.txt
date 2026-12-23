@@ -1,0 +1,14 @@
+# Phase 1-4 (installed now via venv)
+numpy
+matplotlib
+pandas
+scikit-learn
+jupyter
+
+# Phase 5+ — install when you reach that phase (large download):
+# torch
+# Phase 7+:
+# transformers
+# datasets
+# tokenizers
+# accelerate
